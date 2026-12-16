@@ -1,0 +1,4 @@
+/* Overrides on top of the default theme. */
+h1 { font-variant: small-caps; letter-spacing: 0.02em; }
+.byline { font-style: normal; text-transform: uppercase; font-size: 0.8em; letter-spacing: 0.08em; }
+.footer { text-align: center; font-style: italic; }

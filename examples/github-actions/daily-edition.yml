@@ -1,0 +1,33 @@
+# Example: publish an edition every morning from GitHub Actions.
+# Copy to .github/workflows/ in YOUR edition repo (the one holding your config and theme).
+name: Daily edition
+
+on:
+  schedule:
+    # GitHub cron is UTC only. Pick the UTC time that matches your local publishing time.
+    - cron: '0 13 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build, sign (NIP-46), publish, deliver
+        env:
+          NOSTR_BUNKER_URL: ${{ secrets.NOSTR_BUNKER_URL }}
+          NOSTR_CLIENT_SECRET: ${{ secrets.NOSTR_CLIENT_SECRET }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          KINDLE_FROM_EMAIL: ${{ secrets.KINDLE_FROM_EMAIL }}
+          KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+        run: npx --yes nostr-edition build --config nostr-edition.config.json --send-kindle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edition
+          path: output/
+          retention-days: 30

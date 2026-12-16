@@ -1,0 +1,434 @@
+{
+  "note": "Throwaway fixture keys (derived from public seeds); placeholder text. index -> relay A, outbox -> relay B.",
+  "relayA": "ws://127.0.0.1:7771",
+  "relayB": "ws://127.0.0.1:7772",
+  "writerList": "naddr1qvzqqqr4xqpzpqy3fa08dcl0ty0la7m0yqfjgvyng88paq8s3ss72rj89gkxpxxlqyfhwue69uhnzv3h9cczuvpwxyarwdehxyqqwamjd96x2unnw3907v",
+  "index": [
+    {
+      "kind": 0,
+      "content": "{\"name\":\"Fixture Editor\"}",
+      "tags": [],
+      "created_at": 1794834000,
+      "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+      "id": "aae7c9a2706dd23c4de1efdd6d9ddd76e1e48fb7631691fca5c1debe4af25152",
+      "sig": "910027a2ea8a1e4e2e14158e6c791608d70442a8a0f919c8a7d0adf9138d3294bde69af92c2de242fa0c210aaa563ffa75de47870ef3503b8342de3bef631ef7"
+    },
+    {
+      "kind": 10002,
+      "content": "",
+      "tags": [
+        [
+          "r",
+          "ws://127.0.0.1:7771"
+        ]
+      ],
+      "created_at": 1794834000,
+      "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+      "id": "def9d99c8ac917cdc4ae8a875bfd936c4964a5b6e60ca17d1ea8cf7333050d82",
+      "sig": "f1faad013cdebf94dcbedd127bdf96ac3f5861a241ae2e88e2cfb2a0cf9b16c0016f16ef575178ef00c265b5ae00c1b6d480c47585dea7c36ffdc19a843f5721"
+    },
+    {
+      "kind": 30000,
+      "content": "",
+      "tags": [
+        [
+          "d",
+          "writers"
+        ],
+        [
+          "title",
+          "Writers"
+        ],
+        [
+          "p",
+          "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4"
+        ]
+      ],
+      "created_at": 1795698000,
+      "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+      "id": "d24de532f6f651b264a0740243a1d2c7799d00290fcc529774a253ed6dc9ff8b",
+      "sig": "b43c234ebc8c24b76ff1ff132a93fc708422496a5d16acc35863b66825cfe35a6c52a70e5b4c6d461aa1f2099ed4d8d9e0872e878f4dcdcf1c0db737f142040d"
+    },
+    {
+      "kind": 30000,
+      "content": "",
+      "tags": [
+        [
+          "d",
+          "writers"
+        ],
+        [
+          "title",
+          "Writers"
+        ],
+        [
+          "p",
+          "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4"
+        ],
+        [
+          "p",
+          "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c"
+        ],
+        [
+          "p",
+          "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6"
+        ]
+      ],
+      "created_at": 1796562000,
+      "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+      "id": "8b015ce66e75355d1658b0f8c04bdf5fad0c7ad0946ca21a2d4465fd56a65589",
+      "sig": "b42b92b939852c2a24b736f7db6ac1567f0d33567bed2dd51aedf217ad1f3a857de8a3c2750a6bfc7e5819efd854fc8319d4f4b6bc1d1542b36ae809e3680211"
+    },
+    {
+      "kind": 30024,
+      "content": "A long read, drafted through the week.\n\n## Part one\n\nPlaceholder text.",
+      "tags": [
+        [
+          "d",
+          "weekend-long-read"
+        ],
+        [
+          "title",
+          "The Weekend Long Read"
+        ],
+        [
+          "summary",
+          "A placeholder long read."
+        ],
+        [
+          "t",
+          "longread"
+        ]
+      ],
+      "created_at": 1797418800,
+      "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+      "id": "cc19ad9c3cd3eb5c75bf94930e0c4bd182bf3f92badf402274ad4812bf608dcf",
+      "sig": "5c6593f7ed9314cff41620b86c167f5d2ce544fada45ba64adf28985aec0aa8c6eeae90eff993dd45855327b408e5718c3fa9201ccd990d188a8d5c2188dd934"
+    },
+    {
+      "kind": 0,
+      "content": "{\"name\":\"Old Name\"}",
+      "tags": [],
+      "created_at": 1796648400,
+      "pubkey": "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4",
+      "id": "f88c33bf2c8cc67e69e2ade2f822a91cf917fd4f71260662e0a8ada03fa328e7",
+      "sig": "dc5c948e8bbc3a8ceb5bbfa9fbd165913fd2cb9914b28d608893837abc2c1d773439bdc14889116c14dbdc64895f2a5ef98a6c8f82ee7f9a0e46449dfc59c7a2"
+    },
+    {
+      "kind": 0,
+      "content": "{\"name\":\"Fixture Carpenter\",\"lud16\":\"carpenter@example.com\"}",
+      "tags": [],
+      "created_at": 1797253200,
+      "pubkey": "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4",
+      "id": "ea5a658f287c4a2cd72f26a844bca5100de565d46b17c1e25e2da5a5aac70548",
+      "sig": "2515280557d406b60114af383473327fa238553c00132faa26e2e89c6245fb255fbbd6e81a0195e4b03d6bc115d327d875c1e55c26f329ad32cd681911a35d35"
+    },
+    {
+      "kind": 0,
+      "content": "{\"name\":\"Fixture Economist\",\"lud16\":\"economist@example.com\"}",
+      "tags": [],
+      "created_at": 1797253200,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "cf36d24d18f382197d8fc08b2d488f080bd511820b8cb3809f7fe9417fe26278",
+      "sig": "22adfefe5b30f1721c145c80da152bcc6f9385acffceb36844cdc3774480108613b2962bdef81d5babad64a5cfa6c247c917afa960481dda824df4c71977431e"
+    },
+    {
+      "kind": 0,
+      "content": "{\"name\":\"Fixture Hiker\"}",
+      "tags": [],
+      "created_at": 1797253200,
+      "pubkey": "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6",
+      "id": "ebcb5229fae726d8c33470676d228c5e4083f4e0a5f3281de8a2adf08fde90b6",
+      "sig": "09ed6fa21ebba69969483ef95210726a8a8e3b5b900ebf3e188a0f3759b0effb96b163d73a7cb95456f1bdff8310de11fc1cbbea521c7dc1e3fbe63ffd273dda"
+    },
+    {
+      "kind": 10002,
+      "content": "",
+      "tags": [
+        [
+          "r",
+          "ws://127.0.0.1:7772",
+          "write"
+        ],
+        [
+          "r",
+          "ws://127.0.0.1:7771",
+          "read"
+        ]
+      ],
+      "created_at": 1796994000,
+      "pubkey": "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4",
+      "id": "254372d85ab6a36a1adcd025f3e209b2013784ba4388d3e42c68a6f14269586b",
+      "sig": "2b200bbe91bbfd5deaf8ba00bcdbf63e3eccda835e29620977d6130e8a1042930bb5e7673c22848db00b3ea882fdbe6c3279500269898a84f2083ef413437afe"
+    },
+    {
+      "kind": 30023,
+      "content": "Large systems fail loudly. Small ones fail quietly and recover quickly.\n\nConsider a village with twenty bakeries rather than one. When a single oven breaks,\nnobody goes hungry. This is not romance; it is *redundancy*.\n\n### Three observations\n\n1. Ownership spread widely makes each failure smaller.\n2. Local knowledge travels badly up a hierarchy.\n3. Sound money lets small savers plan further ahead.\n\n![A chart that will not load](https://example.invalid/chart.png)\n\nThe chart above is deliberately unreachable, to test that the edition degrades\ngracefully when a remote image is missing.\n\n<script>alert('this must be stripped')</script>",
+      "tags": [
+        [
+          "d",
+          "small-is-sturdy"
+        ],
+        [
+          "title",
+          "Small Is Sturdy"
+        ],
+        [
+          "summary",
+          "A short placeholder essay on why distributed ownership resists shocks."
+        ],
+        [
+          "published_at",
+          "1797418800"
+        ],
+        [
+          "t",
+          "fixture"
+        ]
+      ],
+      "created_at": 1797418800,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "b01f9c28c13f788d7e462b5eacb5572a6a264abb7a34ca55e5ba1cf62e057125",
+      "sig": "d60acc37f581785409c1e01d6e1e3eab22378358fbcd08dc372c0a8198feb637b3f6c68e13eaaec6dafb1555ae540bb04b6825f9201326a43764d4a1f5d368ee"
+    },
+    {
+      "kind": 30023,
+      "content": "The alarm went at four. Coffee, boots, headlamp, and out the door.\n\nOn the skin track the only sound was my own breathing and the squeak of cold snow.\nAt the ridge the sky went from black to grey to a thin line of gold.\n\nCheck the avalanche bulletin before you go. Carry a beacon, shovel and probe, and\npractise with them. The mountain does not care how early you got up.",
+      "tags": [
+        [
+          "d",
+          "first-tracks"
+        ],
+        [
+          "title",
+          "First Tracks Before Dawn"
+        ],
+        [
+          "summary",
+          "A placeholder trip report about an early morning skin up the hill."
+        ],
+        [
+          "published_at",
+          "1797415200"
+        ],
+        [
+          "t",
+          "fixture"
+        ],
+        [
+          "t",
+          "Mountains"
+        ]
+      ],
+      "created_at": 1797415200,
+      "pubkey": "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6",
+      "id": "e242e3c23447cfb3255328d5872096100c9c4dd49f37ada18e24e940b6b2dcf0",
+      "sig": "5b1f103810741af8b1a9143fd232848574e1ad4ccc3208b10fae60b1d7be9e22d92909a1097cdb5465fea0c7d61b721bc67dc06c229e8a65139289aef295e698"
+    },
+    {
+      "kind": 30023,
+      "content": "Stale article body.",
+      "tags": [
+        [
+          "d",
+          "stale"
+        ],
+        [
+          "title",
+          "Stale Article (too old)"
+        ]
+      ],
+      "created_at": 1797166800,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "7b5d8743b535b3933476e97acc72ca1b2ece7cc5b42a2c2c7c1447f91b06f7d7",
+      "sig": "9efee6f972897e77d118916188cea1db301ce6f22587878ece28d816be7fbc5fabcecb5eec405428411cbfb7658d89c14247bfc7b1a8da9fb899a7b041994db0"
+    },
+    {
+      "kind": 30023,
+      "content": "Old essay with a typo fix.",
+      "tags": [
+        [
+          "d",
+          "old-essay"
+        ],
+        [
+          "title",
+          "Old Essay (edited today)"
+        ],
+        [
+          "published_at",
+          "1796821200"
+        ]
+      ],
+      "created_at": 1797424200,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "bbbacc559dc01c079a60a34e3c0db9b8724c359f684fe581de42f2b406a0329a",
+      "sig": "3e5951caf51605b76f505de8b2e6341fd9069965cec1b436054e4e5445d2564e9886d7095aef1e0a18427185ebbcca892b2681417d3423a3fe11fa9800492879"
+    },
+    {
+      "kind": 30023,
+      "content": "I take it back.",
+      "tags": [
+        [
+          "d",
+          "retracted"
+        ],
+        [
+          "title",
+          "Retracted Article"
+        ]
+      ],
+      "created_at": 1797422000,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "1d26f7951807dfd649db44badd7d2859801baf39ec69a03bafaee779d32be642",
+      "sig": "3edf920f8d713704207aabb1b130fbccbf6f527e8d8b4b671536d3c6c01486876a93bc839261004f3c1a6f2f5ebeebe07981605b1590b21283da5af2e94e37dc"
+    },
+    {
+      "kind": 5,
+      "content": "retracted",
+      "tags": [
+        [
+          "a",
+          "30023:66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c:retracted"
+        ],
+        [
+          "k",
+          "30023"
+        ]
+      ],
+      "created_at": 1797423000,
+      "pubkey": "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c",
+      "id": "448f256bec45349fa52a27104cd073a3a3964c4682a06f3ce84d7241605d1fa2",
+      "sig": "bb72d14e66f2fcf57b5c17525faa729eeed9598f065ff814416155b991baf3f3f62abffe837914b543028fd21284c446137aceceabe7443d0cabf8595f054f24"
+    },
+    {
+      "kind": 5,
+      "content": "",
+      "tags": [
+        [
+          "a",
+          "30023:62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6:first-tracks"
+        ]
+      ],
+      "created_at": 1797425900,
+      "pubkey": "d4fe8c7d85382c7a3d77adcb16dd5a0fb01d01e5287614af8f58f1cbc9a5983e",
+      "id": "d6f2a6d95715d5cbc5a415557071caed45b6b22dbb21a421e6d75fcfda05d84e",
+      "sig": "f9e2c574948e95ea64e1a0ef9595ea0fb838b33469ca229d9b59ef52d854a5d37f26f99004e4f54d0277a8de2cfe99eda3ba5cc410db679a5429f9b19014dc0d"
+    },
+    {
+      "kind": 30023,
+      "content": "Body altered after signing.",
+      "tags": [
+        [
+          "d",
+          "tampered"
+        ],
+        [
+          "title",
+          "Tampered Article"
+        ]
+      ],
+      "created_at": 1797425500,
+      "pubkey": "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6",
+      "id": "65661d0dae6da84f5e44e130b6464b3b84d3527dac6b597027858b6a95fadebd",
+      "sig": "8d18577ee7fa6e8b12fc335ad929ff4139548de83fd1510d5e315707c411a798226446a03b65b432607b8a585ed53a359bece19cf739197f7162ada549f8b30d"
+    },
+    {
+      "kind": 30023,
+      "content": "Fake.",
+      "tags": [
+        [
+          "d",
+          "impersonation"
+        ],
+        [
+          "title",
+          "Impersonated Article"
+        ]
+      ],
+      "created_at": 1797425400,
+      "pubkey": "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6",
+      "id": "7859cc6c1a14a7e1e4409d4e2e8171ed90564a12cfa584d89f23301a7ff3af85",
+      "sig": "4475827d18851cf7c4188a1ad8ce2ad1faaf0d557c36e1a41679e81599636bb528c8506dc7075b0c9a124cf51c541df1e6b9be9ec7db7e06b63b171d85b33c83"
+    },
+    {
+      "kind": 30023,
+      "content": "Members only.",
+      "tags": [
+        [
+          "d",
+          "protected"
+        ],
+        [
+          "title",
+          "Protected Article"
+        ],
+        [
+          "-"
+        ]
+      ],
+      "created_at": 1797425300,
+      "pubkey": "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6",
+      "id": "0001ec177b223f62b75d199452ddb97212e307e7c6170c7f8dee50e15d2df7c5",
+      "sig": "be5a6b9beff00bb519b9fa3db23e9042a07eb10a31a861ce84fdce15ab2fe1f1c1533f330ddf958403d450661c2ea292309e315bba7c9ae7b271e7bf6c2497f7"
+    }
+  ],
+  "outbox": [
+    {
+      "kind": 30023,
+      "content": "Every apprentice learns the same rule on the first day: **measure twice, cut once**.\nThe board does not forgive a hurried cut, and neither does a permanent record.\n\n## The workshop and the relay\n\nA relay is a strange kind of workshop. You hand it a signed piece of work and it\nkeeps it exactly as you made it. Nobody can quietly plane down your edges later.\n\n- Sign your work.\n- Keep a copy.\n- Let readers pay you directly.\n\n> The tool you trust is the tool you understand.\n\nThat is the whole argument. The rest is sawdust.",
+      "tags": [
+        [
+          "d",
+          "measure-twice"
+        ],
+        [
+          "title",
+          "Measure Twice, Publish Once"
+        ],
+        [
+          "summary",
+          "Notes on why slow craft and permanent publishing go together."
+        ],
+        [
+          "published_at",
+          "1797422400"
+        ],
+        [
+          "t",
+          "fixture"
+        ],
+        [
+          "image",
+          "https://example.invalid/lead.jpg"
+        ]
+      ],
+      "created_at": 1797422400,
+      "pubkey": "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4",
+      "id": "d28cd4e73d9f477599e6d3c7ab0d27878a06e657bd52833dda9d12a2b38cf525",
+      "sig": "1c3b70f16518d87388b2ad8ccf8b27b36f66c5ca45cb943110f068125029451e4d407e4da0f10019915ea7fbfb3b345d7ad447d7ea862bdba637dcd4a29bf705"
+    },
+    {
+      "kind": 30023,
+      "content": "Early draft. This version should never appear.",
+      "tags": [
+        [
+          "d",
+          "measure-twice"
+        ],
+        [
+          "title",
+          "Measure Twice (OLD DRAFT)"
+        ],
+        [
+          "published_at",
+          "1797408000"
+        ]
+      ],
+      "created_at": 1797408000,
+      "pubkey": "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4",
+      "id": "56de0bf8bbf065fdd4423163f7a140017e5f05a71258d6f9740053dcbaf5c3a6",
+      "sig": "b3874b35f0c0d6f98eaa32f06eafa0fb5670068bcad9353cb6a42e802d95f3b6c2eed9060f6424960a2fcc4e194c43bf3d5f0fdcda61ee1bb9f24818f615bccd"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+/* nostr-edition default theme: plain, high-contrast, e-ink friendly. */
+body { font-family: serif; line-height: 1.45; margin: 0 0.4em; color: #000; background: #fff; }
+h1 { font-size: 1.5em; margin: 0.6em 0 0.2em; line-height: 1.2; }
+h2 { font-size: 1.25em; } h3 { font-size: 1.1em; }
+p { margin: 0 0 0.7em; text-align: left; }
+a { color: #000; text-decoration: underline; }
+.byline { font-style: italic; margin-bottom: 0.3em; }
+.summary { border-left: 3px solid #000; padding-left: 0.6em; margin: 0.8em 0; font-style: italic; }
+.subtitle { font-style: italic; margin-top: 0; }
+blockquote { border-left: 2px solid #000; margin-left: 0; padding-left: 0.8em; }
+pre, code { font-family: monospace; font-size: 0.9em; white-space: pre-wrap; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; } td, th { border: 1px solid #000; padding: 0.2em 0.4em; }
+.lead-image { text-align: center; margin: 0.8em 0; }
+.zap { border-top: 2px solid #000; margin-top: 2em; padding-top: 1em; text-align: center; page-break-inside: avoid; }
+.zap img { width: 45%; max-width: 220px; }
+.small { font-size: 0.8em; word-wrap: break-word; overflow-wrap: break-word; word-break: break-all; }
+.cover { text-align: center; } .cover img { max-height: 95%; }
+.toc li { margin-bottom: 0.5em; } .toc .who { font-style: italic; }
+.footer { border-top: 1px solid #000; margin-top: 1.5em; padding-top: 0.8em; }

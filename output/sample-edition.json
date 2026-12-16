@@ -1,0 +1,57 @@
+{
+  "kind": 30004,
+  "created_at": 1797426000,
+  "content": "",
+  "tags": [
+    [
+      "d",
+      "edition-2026-12-16"
+    ],
+    [
+      "title",
+      "Nostr Edition — 2026-12-16"
+    ],
+    [
+      "published_at",
+      "1797426000"
+    ],
+    [
+      "t",
+      "nostr-edition"
+    ],
+    [
+      "t",
+      "edition"
+    ],
+    [
+      "a",
+      "30023:fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4:measure-twice",
+      "ws://127.0.0.1:7772"
+    ],
+    [
+      "a",
+      "30023:66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c:small-is-sturdy",
+      "ws://127.0.0.1:7771"
+    ],
+    [
+      "a",
+      "30023:62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6:first-tracks",
+      "ws://127.0.0.1:7771"
+    ],
+    [
+      "p",
+      "fba0601eacadaa4eb81c308b4cdf3d14e85448cab57034d960c8ad4110736cb4"
+    ],
+    [
+      "p",
+      "66690d4487a456487ad9032ff14f3c26c6144a8ec349cb65b884a914c98ef79c"
+    ],
+    [
+      "p",
+      "62f890ec14e658d8ac0ea36882be32b67b6a308bae35b082403ff87f6304cea6"
+    ]
+  ],
+  "pubkey": "80914f5e76e3ef591ffefb6f201324309341ce1e80f08c21e50e472a2c6098df",
+  "id": "50dec7e534f74b84584fc1d341e272d44e3c78d34deaad85d51d52af0c990141",
+  "sig": "4cdbcbf4fc72733b6ab4f47e72b35857fcf5f2419a069e7f580cd42aa75e9c40997072327d0bfde44ee95133019308f0d671ad03b7932cda749f9f2a713952a5"
+}

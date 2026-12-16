@@ -1,0 +1,13 @@
+{
+  "editor": "you@example.com",
+  "authors": ["you@example.com"],
+  "tags": [],
+  "window": "since-previous",
+  "lookbackHours": 168,
+  "maxArticles": 20,
+  "timezone": "America/New_York",
+  "idPrefix": "paper",
+  "issueNumbers": true,
+  "theme": "theme.json",
+  "outputs": { "dir": "output", "kobo": false }
+}

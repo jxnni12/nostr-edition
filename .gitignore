@@ -1,0 +1,7 @@
+node_modules/
+.env
+output/*
+!output/sample-digest.epub
+!output/sample-edition.json
+dist/
+*.tgz

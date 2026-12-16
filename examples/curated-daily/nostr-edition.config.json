@@ -1,0 +1,17 @@
+{
+  "editor": "editor@example.com",
+  "writerList": "naddr1...replace-with-your-NIP-51-people-list",
+  "authors": [],
+  "tags": [],
+  "window": "lookback",
+  "lookbackHours": 24,
+  "maxArticles": 10,
+  "timezone": "Europe/London",
+  "idPrefix": "daily",
+  "theme": {
+    "title": "The Daily Relay",
+    "subtitle": "Long-form writing from Nostr, curated every morning",
+    "footer": "Curated from Nostr. Every article is its author's own signed event. Zap the writers you enjoyed."
+  },
+  "outputs": { "dir": "output", "kobo": true }
+}

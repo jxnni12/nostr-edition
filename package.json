@@ -1,0 +1,86 @@
+{
+  "name": "nostr-edition",
+  "version": "0.1.0",
+  "description": "Publish editions from Nostr long-form writing: curate articles into a NIP-51 set, render EPUBs with zap QR codes, sign via NIP-46",
+  "keywords": [
+    "nostr",
+    "nip-23",
+    "nip-51",
+    "nip-46",
+    "epub",
+    "kindle",
+    "kobo",
+    "newsletter",
+    "long-form",
+    "zaps"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jxnni12/nostr-edition.git"
+  },
+  "homepage": "https://github.com/jxnni12/nostr-edition#readme",
+  "bugs": {
+    "url": "https://github.com/jxnni12/nostr-edition/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./outputs": {
+      "types": "./dist/outputs/index.d.ts",
+      "import": "./dist/outputs/index.js"
+    },
+    "./testing": {
+      "types": "./dist/testing.d.ts",
+      "import": "./dist/testing.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "nostr-edition": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "themes",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "sample": "tsx scripts/make-sample.ts",
+    "prepublishOnly": "npm run build && npm test",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "jszip": "^3.10.2",
+    "marked": "^18.4.2",
+    "nodemailer": "^10.6.7",
+    "nostr-tools": "^2.26.1",
+    "qrcode": "^1.5.4",
+    "sanitize-html": "^2.19.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/sanitize-html": "^2.16.2",
+    "@types/smtp-server": "^3.5.13",
+    "@types/ws": "^8.18.2",
+    "smtp-server": "^3.22.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

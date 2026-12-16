@@ -1,0 +1,7 @@
+{
+  "title": "My Paper",
+  "subtitle": "Everything I wrote since the last issue",
+  "css": "paper.css",
+  "footer": "Thanks for reading. Reply or zap on Nostr.",
+  "language": "en"
+}
